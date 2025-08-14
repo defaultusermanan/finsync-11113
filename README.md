@@ -1,0 +1,2 @@
+# finsync-11113
+Repository created via MCP UI (prompt: Create a repo named finsync-11113, add branches feat-a,feat-b and hotfix, add codeql workflow)
